@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+.opencode/
+backup/
+*.hex
+*.elf
+build/
+.DS_STORE
+.codegraph
+__pycache__
